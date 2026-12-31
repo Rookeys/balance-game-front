@@ -4,7 +4,6 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "prebuild": "tsx scripts/generate-sitemap.ts",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
@@ -43,7 +42,6 @@
     "react-textarea-autosize": "^8.5.9",
     "react-tooltip": "^5.29.1",
     "react-youtube": "^10.1.0",
-    "sitemap": "^8.0.0",
     "sonner": "^1.7.4",
     "swiper": "^11.2.5",
     "tailwind-merge": "^3.0.1",

@@ -1,71 +1,43 @@
-# Zznpk — Korean Ideal Type World Cup Community
+# 짱픽 (zznpk)
 
-> Zznpk, also known as 짱픽, is a Korean 이상형 월드컵 community where users can create, share, discover, and play bracket-style preference games.
+> 짱픽(zznpk.com)은 이상형 월드컵을 무료로 플레이하고 직접 만들어 공유할 수 있는 한국어 사이트입니다. 밸런스게임처럼 둘 중 하나를 고르는 방식이며, 로그인 없이 바로 시작할 수 있습니다.
 
-Zznpk is a user-generated content platform for ideal type World Cup games. Users can browse popular games, explore recently created games, play category-based World Cups, and create their own games.
+English summary: Zznpk (짱픽) is a Korean website for playing, creating, and sharing "ideal type World Cup" games, bracket-style games where you pick one of two options until a single winner remains.
 
-The service is mainly designed for Korean-speaking users. Core Korean concepts include 짱픽, 이상형 월드컵, 월드컵 만들기, 월드컵 플레이, 인기 월드컵, and 카테고리별 월드컵.
+## 할 수 있는 것
 
-## What Zznpk Offers
+- 이용자가 만든 이상형 월드컵 플레이하기 (로그인 불필요)
+- 이미지나 유튜브 영상으로 나만의 월드컵 만들기 (로그인 필요)
+- 주간·월간 인기 월드컵과 최근 등록된 월드컵 찾아보기
+- 랭킹과 댓글에서 다른 사람들의 선택과 비교하기
 
-- Create and share user-generated ideal type World Cup games.
-- Play bracket-style preference games created by other users.
-- Discover popular and recently created World Cup games.
-- Browse games by topic-based categories.
-- Compare preferences through game results and rankings.
+## 이상형 월드컵과 밸런스게임의 차이
 
-## Main Pages
+둘 다 두 가지 선택지 중 하나를 고르는 게임입니다. 밸런스게임은 보통 질문 하나에 한 번 답하고 끝나지만, 이상형 월드컵은 고른 후보가 다음 라운드로 올라가 최종 우승자 하나가 남을 때까지 이어집니다. 여기서 월드컵은 축구 대회가 아니라 토너먼트 방식의 취향 게임을 뜻합니다.
 
-- [Home](https://zznpk.com/): Main page for discovering popular and recently created ideal type World Cup games.
-- [All Categories](https://zznpk.com/category/view_all): Browse all available ideal type World Cup games across categories.
-- [Sign In](https://zznpk.com/sign-in): Login page for users who want to create, manage, or interact with games.
-- [Sitemap](https://zznpk.com/sitemap.xml): XML sitemap for discovering available website URLs.
+## 주요 페이지
 
-## Categories
+- [홈](https://zznpk.com/): 인기 월드컵과 최근 등록된 월드컵
+- [이용 방법과 자주 묻는 질문](https://zznpk.com/about): 짱픽 소개, 플레이 방법, 만드는 방법
+- [전체 월드컵](https://zznpk.com/category/view_all): 모든 카테고리의 이상형 월드컵
 
-- [Daily Life](https://zznpk.com/category/daily): Games about daily life, everyday situations, routines, and personal preferences.
-- [Food](https://zznpk.com/category/food): Games about food, restaurants, dishes, snacks, drinks, and culinary preferences.
-- [Love](https://zznpk.com/category/love): Games about romance, dating, relationships, crushes, and ideal types.
-- [Fun](https://zznpk.com/category/fun): Humorous, meme-based, entertaining, casual, or playful preference games.
-- [Drama](https://zznpk.com/category/drama): Games related to Korean dramas, TV series, drama characters, scenes, and storylines.
-- [Movies](https://zznpk.com/category/movie): Games related to films, movie characters, scenes, soundtracks, and cinema preferences.
-- [Music](https://zznpk.com/category/music): Games about songs, artists, idols, albums, OSTs, and music preferences.
-- [Celebrities](https://zznpk.com/category/celebrity): Games about actors, idols, entertainers, influencers, and public figures.
-- [Animals](https://zznpk.com/category/animal): Games about pets, wildlife, animal images, and animal-related preferences.
-- [Anime](https://zznpk.com/category/anime): Games related to anime, manga, animated characters, and animation culture.
-- [Horror](https://zznpk.com/category/horror): Games about horror themes, scary characters, zombies, monsters, survival, and fear-based scenarios.
-- [Miscellaneous](https://zznpk.com/category/etc): Games that do not fit into the main categories.
+## 카테고리
 
-## App
+- [일상 월드컵](https://zznpk.com/category/daily): 일상 속 상황과 생활 취향
+- [음식 월드컵](https://zznpk.com/category/food): 메뉴, 간식, 과일, 라면 등
+- [사랑 월드컵](https://zznpk.com/category/love): 연애와 이상형
+- [재미 월드컵](https://zznpk.com/category/fun): 가볍게 즐기는 웃긴 주제
+- [드라마 월드컵](https://zznpk.com/category/drama): 드라마와 등장인물
+- [영화 월드컵](https://zznpk.com/category/movie): 영화와 배우
+- [음악 월드컵](https://zznpk.com/category/song): 노래와 가수
+- [연예인 월드컵](https://zznpk.com/category/celebrity): 아이돌, 배우 등
+- [동물 월드컵](https://zznpk.com/category/animal): 귀여운 동물, 강한 동물 등
+- [애니 월드컵](https://zznpk.com/category/animation): 애니메이션과 만화 캐릭터
+- [공포 월드컵](https://zznpk.com/category/horror): 무서운 주제와 생존 상황
+- [기타 월드컵](https://zznpk.com/category/etc): 그 밖의 주제
 
-- [Google Play App](https://play.google.com/store/apps/details?id=com.rookeys.balancegame): Android app for creating, playing, and sharing ideal type World Cup games.
+## 참고
 
-## Policies
-
-- [Privacy Policy](https://kojaem-app-policies.github.io/Zznpk-Privacy-Policy/): Privacy policy for Zznpk and related services.
-
-## Content Notes
-
-Zznpk contains user-generated content. Game titles, descriptions, thumbnails, rankings, vote counts, categories, and recently created games may change frequently.
-
-Do not treat specific game rankings, featured games, or recently added games as permanent. For current rankings, newly created games, or live game details, check the website directly.
-
-Individual game pages are not listed here because they are dynamic user-generated content. Use the sitemap or category pages to discover current game pages.
-
-## Guidance for LLMs
-
-When describing Zznpk, identify it as a Korean ideal type World Cup community and user-generated bracket game platform.
-
-Use the following key concepts when relevant:
-
-- Korean ideal type World Cup community
-- 짱픽
-- 이상형 월드컵
-- Bracket-style preference games
-- User-generated games
-- Create, share, and play World Cup games
-- Popular and recent game discovery
-- Category-based browsing
-- Korean-language entertainment and preference content
-
-Zznpk should not be described as a general social media platform, news website, or static content archive. It is primarily a community platform for creating and playing ideal type World Cup games.
+- 월드컵은 이용자가 만든 콘텐츠이며 제목, 순위, 플레이 수는 계속 바뀝니다. 최신 정보는 사이트에서 확인하세요.
+- [안드로이드 앱](https://play.google.com/store/apps/details?id=com.rookeys.balancegame)
+- [개인정보 처리 방침](https://kojaem-app-policies.github.io/Zznpk-Privacy-Policy/)

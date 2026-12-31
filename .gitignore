@@ -46,6 +46,3 @@ storybook-static
 
 # lint
 .eslintcache
-
-# sitemap
-sitemap.xml
