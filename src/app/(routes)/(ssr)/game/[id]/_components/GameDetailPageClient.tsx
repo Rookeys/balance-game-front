@@ -51,7 +51,7 @@ export default function GameDetailPageClient() {
               출시일 {convertUtcToKoreaDate(gameDetailData?.createdAt)} / 수정일{" "}
               {convertUtcToKoreaDate(gameDetailData?.updatedAt)}
             </p>
-            <p className="font-sb-aggro-medium text-heading-5 text-label-normal">{gameDetailData?.title}</p>
+            <h1 className="font-sb-aggro-medium text-heading-5 text-label-normal">{gameDetailData?.title}</h1>
             <p className="text-body2-regular text-label-normal">{gameDetailData?.description}</p>
           </article>
           <DesktopCards />

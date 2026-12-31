@@ -16,9 +16,9 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   if (!label) return { title: "카테고리 페이지", robots: { index: false, follow: true } }
 
   return {
-    title: `${label} 카테고리`,
-    description: `짱픽 이상형월드컵 ${label} 카테고리 페이지입니다. 카테고리에 맞는 이상형월드컵을 플레이해 보세요!`,
-    robots: { index: false, follow: true }
+    title: `${label} 이상형 월드컵 모음`,
+    description: `${label} 이상형 월드컵을 한곳에 모았습니다. 로그인 없이 무료로 플레이하고 랭킹도 확인해 보세요!`,
+    alternates: { canonical: `https://zznpk.com/category/${category.toLowerCase()}` }
   }
 }
 

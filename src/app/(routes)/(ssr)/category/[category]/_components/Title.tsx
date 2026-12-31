@@ -40,9 +40,9 @@ export default function Title() {
   }
 
   return (
-    <p className="flex items-center font-sb-aggro-medium text-heading-4 md:text-heading-3">
+    <h1 className="flex items-center font-sb-aggro-medium text-heading-4 md:text-heading-3">
       {getCategoryLabel(formattedCategory)} 월드컵&nbsp;
       <span className="text-primary-hover">{data?.pages[0].totalElements ?? 0}</span>개
-    </p>
+    </h1>
   )
 }

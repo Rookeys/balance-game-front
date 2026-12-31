@@ -30,7 +30,7 @@ jobs:
           node-version: ${{ inputs.NODE_VERSION }}
 
       - name: Install pnpm
-        run: npm install -g pnpm
+        run: npm install -g pnpm@10
 
       - name: Install dependencies
         run: pnpm install
